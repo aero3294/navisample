@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navi Sample</title>
+</head>
+<body>
+    <header>
+        <div class="site-title">
+            <h1>Navi Sample</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contents">Contents</a></li>
+                <li><a href="#">Sharp</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="wrapper" id="about">
+            <div class="section-title">
+                <h2>About</h2>
+            </div>
+            <div>
+                <img src="img/arion-reyvonputra-CQN6TOX1OvY-unsplash.jpg" alt="">
+            </div>
+        </section>
+
+        <section class="wrapper" id="contents">
+            <div class="section-title">
+                <h2>Contents</h2>
+            </div>
+            <div>
+                <img src="img/pexels-aysegul-delice-1837525708-30375600.jpg" alt="">
+            </div>
+        </section>
+
+        <section class="wrapper sharp" id="#">
+            <div class="section-title">
+                <h2>Sharp</h2>
+            </div>
+            <div>
+                <img src="img/pexels-steshkawillems-1390361.jpg" alt="">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+
+    </footer>
+</body>
+</html>
+
+<style>
+
+    html {
+        margin: 0;
+        padding: 0;
+        font-size: 100%;
+        box-sizing: border-box;
+    }
+
+    a {
+        text-decoration: none;
+        color: #000;
+    }
+
+    a:hover {
+        opacity: 0.7;
+    }
+
+    li {
+        list-style: none;
+    }
+
+    img {
+        width: 400px;
+        height: 400px;
+        object-fit: cover;
+        border-radius: 20px;
+        margin-bottom: 40px;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        height: 100px;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 0 20px;
+    
+    }
+
+    .wrapper {
+        text-align: center;
+    }
+
+    .section-title {
+        font-size: 1.2rem;
+    }
+
+    #about {
+        background-color: rgb(72, 161, 234);
+    }
+
+    #contents {
+        background-color: #fff;
+    }
+
+    .sharp {
+        background-color: #e64b4b;
+    }
+
+    footer {
+        background-color: #aaa0a0;
+        height: 60px;
+    }
+
+
+</style>
